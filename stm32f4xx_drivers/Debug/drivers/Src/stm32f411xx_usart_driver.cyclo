@@ -1,0 +1,14 @@
+../drivers/Src/stm32f411xx_usart_driver.c:18:6:USART_SetBaudRate	5
+../drivers/Src/stm32f411xx_usart_driver.c:84:6:USART_PeriClockControl	8
+../drivers/Src/stm32f411xx_usart_driver.c:118:6:USART_PeripheralControl	2
+../drivers/Src/stm32f411xx_usart_driver.c:130:9:USART_GetFlagStatus	2
+../drivers/Src/stm32f411xx_usart_driver.c:138:6:USART_ClearFlag	1
+../drivers/Src/stm32f411xx_usart_driver.c:142:6:USART_Init	9
+../drivers/Src/stm32f411xx_usart_driver.c:238:6:USART_DeInit	4
+../drivers/Src/stm32f411xx_usart_driver.c:268:6:USART_SendData	6
+../drivers/Src/stm32f411xx_usart_driver.c:330:6:USART_ReceiveData	6
+../drivers/Src/stm32f411xx_usart_driver.c:407:9:USART_SendDataIT	2
+../drivers/Src/stm32f411xx_usart_driver.c:446:9:USART_ReceiveDataIT	2
+../drivers/Src/stm32f411xx_usart_driver.c:479:6:USART_IRQHandling	30
+../drivers/Src/stm32f411xx_usart_driver.c:787:6:USART_IRQinterruptconfg	8
+../drivers/Src/stm32f411xx_usart_driver.c:825:6:USART_IRQPriorityconfg	1

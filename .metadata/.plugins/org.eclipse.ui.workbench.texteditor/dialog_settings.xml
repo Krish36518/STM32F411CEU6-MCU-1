@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="true"/>
+	<list key="searchhistory">
+		<item value="I2C"/>
+		<item value="I2Cx"/>
+		<item value="I2C_ClearADDRFlag"/>
+		<item value="@GPIO_PIN_NUMBERS"/>
+		<item value="@GPIO_PIN_OUTPUT_TYPES"/>
+		<item value="SPI"/>
+	</list>
+	<list key="replacehistory">
+		<item value="USART"/>
+		<item value="USARTx"/>
+		<item value="I2C"/>
+	</list>
+</section>

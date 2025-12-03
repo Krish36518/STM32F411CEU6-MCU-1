@@ -1,0 +1,8 @@
+../bsp/lcd.c:7:6:lcd_send_command	1
+../bsp/lcd.c:20:6:lcd_send_char	1
+../bsp/lcd.c:35:6:lcd_init	1
+../bsp/lcd.c:111:13:write_4bits	1
+../bsp/lcd.c:121:13:lcd_enable	1
+../bsp/lcd.c:129:6:lcd_display_clear	1
+../bsp/lcd.c:136:6:mdelay	2
+../bsp/lcd.c:140:6:udelay	2

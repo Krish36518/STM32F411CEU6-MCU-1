@@ -1,0 +1,42 @@
+22:23:06 **** Incremental Build of configuration Debug for project stm32f4xx_drivers ****
+make -j18 all 
+arm-none-eabi-gcc "../bsp/lcd.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F411CEUx -c -I../Inc -I"C:/Users/Krish/STM32CubeIDE/workspace_1.19.0/stm32f4xx_drivers/bsp" -I"C:/Users/Krish/STM32CubeIDE/workspace_1.19.0/stm32f4xx_drivers/drivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"bsp/lcd.d" -MT"bsp/lcd.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "bsp/lcd.o"
+arm-none-eabi-gcc -o "stm32f4xx_drivers.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Krish\STM32CubeIDE\workspace_1.19.0\stm32f4xx_drivers\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="stm32f4xx_drivers.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: stm32f4xx_drivers.elf
+ 
+arm-none-eabi-size  stm32f4xx_drivers.elf 
+arm-none-eabi-objdump -h -S stm32f4xx_drivers.elf  > "stm32f4xx_drivers.list"
+   text	   data	    bss	    dec	    hex	filename
+  10080	    116	   1964	  12160	   2f80	stm32f4xx_drivers.elf
+Finished building: default.size.stdout
+ 
+Finished building: stm32f4xx_drivers.list
+ 
+13:06:48 **** Build of configuration Debug for project 001HELLOWORLD ****
+make -j18 all 
+arm-none-eabi-size  001HELLOWORLD.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3396	     92	   1900	   5388	   150c	001HELLOWORLD.elf
+Finished building: default.size.stdout
+ 
+13:14:08 **** Incremental Build of configuration Debug for project 001HELLOWORLD ****
+make -j18 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F411CEUx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "001HELLOWORLD.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Krish\STM32CubeIDE\workspace_1.19.0\001HELLOWORLD\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="001HELLOWORLD.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 001HELLOWORLD.elf
+ 
+arm-none-eabi-size  001HELLOWORLD.elf 
+arm-none-eabi-objdump -h -S 001HELLOWORLD.elf  > "001HELLOWORLD.list"
+   text	   data	    bss	    dec	    hex	filename
+   3792	     92	   1900	   5784	   1698	001HELLOWORLD.elf
+Finished building: default.size.stdout
+ 
+Finished building: 001HELLOWORLD.list
+ 
+13:14:49 **** Incremental Build of configuration Debug for project 001HELLOWORLD ****
+make -j18 all 
+arm-none-eabi-size  001HELLOWORLD.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3792	     92	   1900	   5784	   1698	001HELLOWORLD.elf
+Finished building: default.size.stdout
+ 

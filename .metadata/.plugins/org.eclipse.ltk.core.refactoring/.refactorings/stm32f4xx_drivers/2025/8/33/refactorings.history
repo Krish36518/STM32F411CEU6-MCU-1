@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;stm32f4xx_drivers/drivers/Inc/stm32f411xx_i2x_driver.h&apos; to &apos;stm32f411xx_i2c_driver.h&apos;" description="Rename resource &apos;stm32f411xx_i2x_driver.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="drivers/Inc/stm32f411xx_i2x_driver.h" name="stm32f411xx_i2c_driver.h" stamp="1754983379178" updateReferences="true"/>
+</session>

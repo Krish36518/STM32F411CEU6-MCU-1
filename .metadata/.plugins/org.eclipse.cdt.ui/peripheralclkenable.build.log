@@ -1,0 +1,10 @@
+18:08:54 **** Incremental Build of configuration Debug for project peripheralclkenable ****
+make -j18 all 
+arm-none-eabi-size  peripheralclkenable.elf 
+   text	   data	    bss	    dec	    hex	filename
+    712	      0	   1568	   2280	    8e8	peripheralclkenable.elf
+Finished building: default.size.stdout
+ 
+
+18:08:54 Build Finished. 0 errors, 0 warnings. (took 211ms)
+

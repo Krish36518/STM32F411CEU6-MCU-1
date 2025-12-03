@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include "stm32f411xx.h"
+
+void GPIO_SWO(void);
+
+int main(void)
+{
+	GPIO_SWO();
+	printf("Hello");
+	while(1);
+}
+void GPIO_SWO(void)
+{
+	GPIO_Handle_t gpio;
+	gpio.GPIO_Pinconfg.GPIO_PinMode = GPIO_MODE_ALTFN;
+	gpio.GPIO_Pinconfg.GPIO_PinAltFunMode = 0;
+	gpio.GPIO_Pinconfg.GPIO_PinNumber = GPIO_PIN_NO_3;
+
+	gpio.pGPIOx = GPIOB;
+	GPIO_Init(&gpio);
+
+}
+
